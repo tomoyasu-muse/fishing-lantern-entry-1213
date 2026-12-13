@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2742%27 fill=%27%23e63946%27/%3E%3Cpath d=%27M8 50a42 42 0 0 0 84 0z%27 fill=%27%23f8f4e8%27/%3E%3C/svg%3E">
+<title>Lanternwater — a dusk-lake fishing game</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #141a2c; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Lanternwater fishing game: aim with the mouse or arrow keys, hold Space to charge a cast, strike when the bobber plunges, then hold to reel while easing off during surges"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
